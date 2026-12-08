@@ -1,6 +1,6 @@
 # 📰 Web-3D News
 
-> Cập nhật tự động lúc **15:02 08/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
+> Cập nhật tự động lúc **04:12 09/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
 
 ---
 
@@ -20,11 +20,11 @@
 
 | Phiên bản | Ngày | Ghi chú |
 |---|---|---|
+| [9.39.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0) | 08/12/2026 | - Fix typos in comments - by [JayPokale](https://github.com/JayPokale) ([#19339](https://github.com/ |
 | [9.38.1](https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.1) | 02/12/2026 | - Honor projectionLayerInit.scaleFactor on WebGPU XR sessions - by [matthargett](https://github.com/ |
 | [9.38.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.0) | 26/11/2026 | - Atmosphere depth improvements - by [kircher1](https://github.com/kircher1) ([#19226](https://githu |
-| [9.37.2](https://github.com/BabylonJS/Babylon.js/releases/tag/9.37.2) | 23/11/2026 | - Keep Vector3.SlerpToRef on the sphere for opposite and nearly opposite vectors - by [SwastikTripat |
 
-**npm latest:** `babylonjs@9.38.1` — 02/12/2026
+**npm latest:** `babylonjs@9.39.0` — 08/12/2026
 
 ---
 
