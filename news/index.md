@@ -1,6 +1,6 @@
 # 📰 Web-3D News
 
-> Cập nhật tự động lúc **09:22 14/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
+> Cập nhật tự động lúc **01:46 15/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
 
 ---
 
@@ -20,11 +20,11 @@
 
 | Phiên bản | Ngày | Ghi chú |
 |---|---|---|
+| [9.40.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0) | 15/12/2026 | - chore(deps): update age-eligible dependencies - by [RaananW](https://github.com/RaananW) ([#19387] |
 | [9.39.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0) | 08/12/2026 | - Fix typos in comments - by [JayPokale](https://github.com/JayPokale) ([#19339](https://github.com/ |
 | [9.38.1](https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.1) | 02/12/2026 | - Honor projectionLayerInit.scaleFactor on WebGPU XR sessions - by [matthargett](https://github.com/ |
-| [9.38.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.0) | 26/11/2026 | - Atmosphere depth improvements - by [kircher1](https://github.com/kircher1) ([#19226](https://githu |
 
-**npm latest:** `babylonjs@9.39.0` — 08/12/2026
+**npm latest:** `babylonjs@9.40.0` — 14/12/2026
 
 ---
 
