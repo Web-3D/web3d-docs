@@ -1,6 +1,6 @@
 # 📰 Web-3D News
 
-> Cập nhật tự động lúc **01:14 18/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
+> Cập nhật tự động lúc **08:59 18/12/2026** (UTC+7) · [Nguồn dữ liệu](#nguon-du-lieu)
 
 ---
 
@@ -10,9 +10,8 @@
 
 | Phiên bản | Ngày | Ghi chú |
 |---|---|---|
-| [r187](https://github.com/mrdoob/three.js/releases/tag/r187) | 30/10/2026 | - Global |
-| [r186](https://github.com/mrdoob/three.js/releases/tag/r186) | 24/09/2026 | - Global |
-| [r185](https://github.com/mrdoob/three.js/releases/tag/r185) | 02/07/2026 | - Global |
+_Không lấy được dữ liệu._
+
 
 **npm latest:** `three@0.187.0` — 30/10/2026
 
@@ -20,9 +19,8 @@
 
 | Phiên bản | Ngày | Ghi chú |
 |---|---|---|
-| [9.40.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0) | 15/12/2026 | - chore(deps): update age-eligible dependencies - by [RaananW](https://github.com/RaananW) ([#19387] |
-| [9.39.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0) | 08/12/2026 | - Fix typos in comments - by [JayPokale](https://github.com/JayPokale) ([#19339](https://github.com/ |
-| [9.38.1](https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.1) | 02/12/2026 | - Honor projectionLayerInit.scaleFactor on WebGPU XR sessions - by [matthargett](https://github.com/ |
+_Không lấy được dữ liệu._
+
 
 **npm latest:** `babylonjs@9.40.0` — 14/12/2026
 
